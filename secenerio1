@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+
+// Laptop class
+class Laptop {
+private:
+    string brand;
+    string model;
+    float price;
+    int ram;       // in GB
+    int storage;   // in GB
+
+public:
+    // Function to input laptop details
+    void inputDetails() {
+        cout << "Enter Brand: ";
+        cin >> brand;
+        cout << "Enter Model: ";
+        cin >> model;
+        cout << "Enter Price: ";
+        cin >> price;
+        cout << "Enter RAM (GB): ";
+        cin >> ram;
+        cout << "Enter Storage (GB): ";
+        cin >> storage;
+    }
+
+    // Function to display laptop details
+    void displayDetails() {
+        cout << "\nLaptop Details:" << endl;
+        cout << "Brand: " << brand << endl;
+        cout << "Model: " << model << endl;
+        cout << "Price: $" << price << endl;
+        cout << "RAM: " << ram << " GB" << endl;
+        cout << "Storage: " << storage << " GB" << endl;
+    }
+};
+
+int main() {
+    int n;
+    cout << "How many laptops do you want to enter? ";
